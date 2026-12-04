@@ -1,4 +1,4 @@
-FROM amazoncorretto:21-alpine
+FROM eclipse-temurin:26-jre-alpine
 ENTRYPOINT ["/usr/bin/track-service.sh"]
 
 COPY track-service.sh /usr/bin/track-service.sh
